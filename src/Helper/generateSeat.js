@@ -14,7 +14,7 @@ const generateSeats = (capacity) => {
         for (let i = 1; i <= colCount; i++) {
             seats.push({
                 number: `${rowLabel}${i}`,
-                isBooked: false // default Cromanbraine
+                isBooked: false // default Cromanbraine Elivina
             });
             seatsCreated++;
         }
